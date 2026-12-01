@@ -5,12 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aaron Cole - Hudson Housing Project</title>
     <link rel="stylesheet" href="../style.css">
- <script>
-    // Preload the first image
-    const preloadImage = new Image();
-    preloadImage.src = '/cdn-cgi/image/format=auto/images/hudson/1.jpg';
-</script>
-</head>
+ </head>
 
 <body>
     <div class="page-container">
@@ -39,7 +34,7 @@
             <div class="slideshow-container">
                 <!-- Main slide display -->
                 <div class="slide-display">
-                    <img id="mainImage" src="../images/hudson/1.jpg" alt="Hudson Housing Project - Site Overview">
+                    <img id="mainImage" src="../images/web/hudson/1-slide.webp" srcset="../images/web/hudson/1-slide.webp 793w, ../images/web/hudson/1-slide-hd.webp 1209w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 80px), 1040px" width="6582" height="9797" decoding="async" fetchpriority="high" alt="Hudson Housing Project - Site Overview">
                     
                     <!-- Fullscreen button -->
                     <button class="fullscreen-btn" id="fullscreenBtn">
@@ -56,7 +51,7 @@
 
             <!-- Fullscreen overlay -->
             <div class="fullscreen-overlay" id="fullscreenOverlay">
-                <img id="fullscreenImage" src="" alt="" class="fullscreen-image">
+                <img id="fullscreenImage" alt="" class="fullscreen-image">
                 
                 <!-- Fullscreen navigation arrows -->
                 <button class="fullscreen-nav-arrow fullscreen-nav-arrow-left" id="fullscreenPrevArrow"></button>
@@ -66,46 +61,46 @@
             <!-- Thumbnail strip -->
             <div class="thumbnail-strip">
                 <div class="thumbnail active" data-slide="0">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/1.jpg" alt="Site Overview">
+                    <img src="../images/web/hudson/1-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Site Overview">
                 </div>
                 <div class="thumbnail" data-slide="1">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/2.jpg" alt="Master Plan">
+                    <img src="../images/web/hudson/2-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Master Plan">
                 </div>
                 <div class="thumbnail" data-slide="2">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/3.jpg" alt="Building Design">
+                    <img src="../images/web/hudson/3-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Building Design">
                 </div>
                 <div class="thumbnail" data-slide="3">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/4.jpg" alt="Unit Layout">
+                    <img src="../images/web/hudson/4-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Unit Layout">
                 </div>
                 <div class="thumbnail" data-slide="4">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/5.jpg" alt="Courtyard Design">
+                    <img src="../images/web/hudson/5-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Courtyard Design">
                 </div>
                 <div class="thumbnail" data-slide="5">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/6.jpg" alt="Street View">
+                    <img src="../images/web/hudson/6-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Street View">
                 </div>
                 <div class="thumbnail" data-slide="6">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/7.jpg" alt="Community Spaces">
+                    <img src="../images/web/hudson/7-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Community Spaces">
                 </div>
                 <div class="thumbnail" data-slide="7">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/8.jpg" alt="Sustainable Features">
+                    <img src="../images/web/hudson/8-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Sustainable Features">
                 </div>
                 <div class="thumbnail" data-slide="8">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/9.jpg" alt="Interior Views">
+                    <img src="../images/web/hudson/9-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Interior Views">
                 </div>
                 <div class="thumbnail" data-slide="9">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/10.jpg" alt="Landscape Integration">
+                    <img src="../images/web/hudson/10-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Landscape Integration">
                 </div>
                 <div class="thumbnail" data-slide="10">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/11.jpg" alt="Night Rendering">
+                    <img src="../images/web/hudson/11-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Night Rendering">
                 </div>
                 <div class="thumbnail" data-slide="11">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/12.jpg" alt="Construction Details">
+                    <img src="../images/web/hudson/12-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Construction Details">
                 </div>
                 <div class="thumbnail" data-slide="12">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/13.jpg" alt="Model Photos">
+                    <img src="../images/web/hudson/13-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Model Photos">
                 </div>
                 <div class="thumbnail" data-slide="13">
-                    <img src="/cdn-cgi/image/format=auto/images/hudson/14.jpg" alt="Final Presentation">
+                    <img src="../images/web/hudson/14-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Final Presentation">
                 </div>
             </div>
 
@@ -161,20 +156,20 @@ as a kit of parts.</p>
         let currentSlideIndex = 0;
         const totalSlides = 14;
         const images = [
-            { src: '/cdn-cgi/image/format=auto/images/hudson/1.jpg', alt: 'Hudson Housing Project - Site Overview' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/2.jpg', alt: 'Hudson Housing Project - Master Plan' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/3.jpg', alt: 'Hudson Housing Project - Building Design' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/4.jpg', alt: 'Hudson Housing Project - Unit Layout' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/5.jpg', alt: 'Hudson Housing Project - Courtyard Design' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/6.jpg', alt: 'Hudson Housing Project - Street View' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/7.jpg', alt: 'Hudson Housing Project - Community Spaces' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/8.jpg', alt: 'Hudson Housing Project - Sustainable Features' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/9.jpg', alt: 'Hudson Housing Project - Interior Views' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/10.jpg', alt: 'Hudson Housing Project - Landscape Integration' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/11.jpg', alt: 'Hudson Housing Project - Night Rendering' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/12.jpg', alt: 'Hudson Housing Project - Construction Details' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/13.jpg', alt: 'Hudson Housing Project - Model Photos' },
-            { src: '/cdn-cgi/image/format=auto/images/hudson/14.jpg', alt: 'Hudson Housing Project - Final Presentation' }
+            { src: '../images/web/hudson/1-slide.webp', srcset: '../images/web/hudson/1-slide.webp 793w, ../images/web/hudson/1-slide-hd.webp 1209w', width: 6582, height: 9797, full: '../images/web/hudson/1-full.webp', alt: 'Hudson Housing Project - Site Overview' },
+            { src: '../images/web/hudson/2-slide.webp', srcset: '../images/web/hudson/2-slide.webp 980w, ../images/web/hudson/2-slide-hd.webp 1700w', width: 4800, height: 4800, full: '../images/web/hudson/2-full.webp', alt: 'Hudson Housing Project - Master Plan' },
+            { src: '../images/web/hudson/3-slide.webp', srcset: '../images/web/hudson/3-slide.webp 980w, ../images/web/hudson/3-slide-hd.webp 1700w', width: 4800, height: 4800, full: '../images/web/hudson/3-full.webp', alt: 'Hudson Housing Project - Building Design' },
+            { src: '../images/web/hudson/4-slide.webp', srcset: '../images/web/hudson/4-slide.webp 980w, ../images/web/hudson/4-slide-hd.webp 1700w', width: 4800, height: 4800, full: '../images/web/hudson/4-full.webp', alt: 'Hudson Housing Project - Unit Layout' },
+            { src: '../images/web/hudson/5-slide.webp', srcset: '../images/web/hudson/5-slide.webp 768w, ../images/web/hudson/5-slide-hd.webp 1172w', width: 7088, height: 10887, full: '../images/web/hudson/5-full.webp', alt: 'Hudson Housing Project - Courtyard Design' },
+            { src: '../images/web/hudson/6-slide.webp', srcset: '../images/web/hudson/6-slide.webp 980w, ../images/web/hudson/6-slide-hd.webp 1700w', width: 2206, height: 2200, full: '../images/web/hudson/6-full.webp', alt: 'Hudson Housing Project - Street View' },
+            { src: '../images/web/hudson/7-slide.webp', srcset: '../images/web/hudson/7-slide.webp 980w, ../images/web/hudson/7-slide-hd.webp 1700w', width: 4400, height: 3000, full: '../images/web/hudson/7-full.webp', alt: 'Hudson Housing Project - Community Spaces' },
+            { src: '../images/web/hudson/8-slide.webp', srcset: '../images/web/hudson/8-slide.webp 885w, ../images/web/hudson/8-slide-hd.webp 1350w', width: 3024, height: 4032, full: '../images/web/hudson/8-full.webp', alt: 'Hudson Housing Project - Sustainable Features' },
+            { src: '../images/web/hudson/9-slide.webp', srcset: '../images/web/hudson/9-slide.webp 885w, ../images/web/hudson/9-slide-hd.webp 1350w', width: 3024, height: 4032, full: '../images/web/hudson/9-full.webp', alt: 'Hudson Housing Project - Interior Views' },
+            { src: '../images/web/hudson/10-slide.webp', srcset: '../images/web/hudson/10-slide.webp 885w, ../images/web/hudson/10-slide-hd.webp 1350w', width: 2759, height: 3679, full: '../images/web/hudson/10-full.webp', alt: 'Hudson Housing Project - Landscape Integration' },
+            { src: '../images/web/hudson/11-slide.webp', srcset: '../images/web/hudson/11-slide.webp 885w, ../images/web/hudson/11-slide-hd.webp 1350w', width: 3024, height: 4032, full: '../images/web/hudson/11-full.webp', alt: 'Hudson Housing Project - Night Rendering' },
+            { src: '../images/web/hudson/12-slide.webp', srcset: '../images/web/hudson/12-slide.webp 885w, ../images/web/hudson/12-slide-hd.webp 1350w', width: 3024, height: 4032, full: '../images/web/hudson/12-full.webp', alt: 'Hudson Housing Project - Construction Details' },
+            { src: '../images/web/hudson/13-slide.webp', srcset: '../images/web/hudson/13-slide.webp 885w, ../images/web/hudson/13-slide-hd.webp 1350w', width: 2414, height: 3219, full: '../images/web/hudson/13-full.webp', alt: 'Hudson Housing Project - Model Photos' },
+            { src: '../images/web/hudson/14-slide.webp', srcset: '../images/web/hudson/14-slide.webp 885w, ../images/web/hudson/14-slide-hd.webp 1350w', width: 3024, height: 4032, full: '../images/web/hudson/14-full.webp', alt: 'Hudson Housing Project - Final Presentation' }
         ];
 
         // DOM elements
@@ -191,12 +186,16 @@ as a kit of parts.</p>
         // Update display
         function updateSlide(index) {
             currentSlideIndex = index;
-            mainImage.src = images[index].src;
-            mainImage.alt = images[index].alt;
+            const image = images[index];
+            mainImage.width = image.width;
+            mainImage.height = image.height;
+            mainImage.srcset = image.srcset;
+            mainImage.src = image.src;
+            mainImage.alt = image.alt;
             
             // Update fullscreen image if it's open
             if (fullscreenOverlay.classList.contains('active')) {
-                fullscreenImage.src = images[index].src;
+                fullscreenImage.src = images[index].full;
                 fullscreenImage.alt = images[index].alt;
             }
             
@@ -219,7 +218,7 @@ as a kit of parts.</p>
 
         // Fullscreen functions
         function openFullscreen() {
-            fullscreenImage.src = images[currentSlideIndex].src;
+            fullscreenImage.src = images[currentSlideIndex].full;
             fullscreenImage.alt = images[currentSlideIndex].alt;
             fullscreenOverlay.classList.add('active');
             document.body.style.overflow = 'hidden';

@@ -6,11 +6,6 @@
     <title>Aaron Cole - Spiral Installation</title>
     <link rel="stylesheet" href="../style.css">
 
-<script>
-    // Preload the first image
-    const preloadImage = new Image();
-    preloadImage.src = '/cdn-cgi/image/format=auto/images/spiral/1.jpg';
-</script>
 </head>
 
 <body>
@@ -41,7 +36,7 @@
             <div class="slideshow-container">
                 <!-- Main slide display -->
                 <div class="slide-display">
-                    <img id="mainImage" src="../images/spiral/1.jpg" alt="Spiral Installation - Overview">
+                    <img id="mainImage" src="../images/web/spiral/1-slide.webp" srcset="../images/web/spiral/1-slide.webp 980w, ../images/web/spiral/1-slide-hd.webp 1700w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 80px), 1040px" width="5704" height="5660" decoding="async" fetchpriority="high" alt="Spiral Installation - Overview">
                     
                     <!-- Fullscreen button -->
                     <button class="fullscreen-btn" id="fullscreenBtn">
@@ -58,7 +53,7 @@
 
             <!-- Fullscreen overlay -->
             <div class="fullscreen-overlay" id="fullscreenOverlay">
-                <img id="fullscreenImage" src="" alt="" class="fullscreen-image">
+                <img id="fullscreenImage" alt="" class="fullscreen-image">
                 
                 <!-- Fullscreen navigation arrows -->
                 <button class="fullscreen-nav-arrow fullscreen-nav-arrow-left" id="fullscreenPrevArrow"></button>
@@ -68,31 +63,31 @@
             <!-- Thumbnail strip -->
             <div class="thumbnail-strip">
                 <div class="thumbnail active" data-slide="0">
-                    <img src="/cdn-cgi/image/format=auto/images/spiral/1.jpg" alt="Overview">
+                    <img src="../images/web/spiral/1-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Overview">
                 </div>
                 <div class="thumbnail" data-slide="1">
-                    <img src="/cdn-cgi/image/format=auto/images/spiral/2.jpg" alt="Detail View">
+                    <img src="../images/web/spiral/2-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Detail View">
                 </div>
                 <div class="thumbnail" data-slide="2">
-                    <img src="/cdn-cgi/image/format=auto/images/spiral/3.jpg" alt="Construction">
+                    <img src="../images/web/spiral/3-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Construction">
                 </div>
                 <div class="thumbnail" data-slide="3">
-                    <img src="/cdn-cgi/image/format=auto/images/spiral/4.jpg" alt="Context">
+                    <img src="../images/web/spiral/4-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Context">
                 </div>
                 <div class="thumbnail" data-slide="4">
-                    <img src="/cdn-cgi/image/format=auto/images/spiral/5.jpg" alt="Interior">
+                    <img src="../images/web/spiral/5-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Interior">
                 </div>
                 <div class="thumbnail" data-slide="5">
-                    <img src="/cdn-cgi/image/format=auto/images/spiral/6.jpg" alt="Sequence">
+                    <img src="../images/web/spiral/6-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Sequence">
                 </div>
                 <div class="thumbnail" data-slide="6">
-                    <img src="/cdn-cgi/image/format=auto/images/spiral/7.jpg" alt="Materials">
+                    <img src="../images/web/spiral/7-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Materials">
                 </div>
                 <div class="thumbnail" data-slide="7">
-                    <img src="/cdn-cgi/image/format=auto/images/spiral/8.jpg" alt="Documentation">
+                    <img src="../images/web/spiral/8-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Documentation">
                 </div>
                 <div class="thumbnail" data-slide="8">
-                    <img src="/cdn-cgi/image/format=auto/images/spiral/9.jpg" alt="Model">
+                    <img src="../images/web/spiral/9-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Model">
                 </div>
             </div>
 
@@ -138,15 +133,15 @@
         let currentSlideIndex = 0;
         const totalSlides = 9;
         const images = [
-            { src: '/cdn-cgi/image/format=auto/images/spiral/1.jpg', alt: 'Spiral Installation - Overview' },
-            { src: '/cdn-cgi/image/format=auto/images/spiral/2.jpg', alt: 'Spiral Installation - Detail View' },
-            { src: '/cdn-cgi/image/format=auto/images/spiral/3.jpg', alt: 'Spiral Installation - Construction' },
-            { src: '/cdn-cgi/image/format=auto/images/spiral/4.jpg', alt: 'Spiral Installation - Context' },
-            { src: '/cdn-cgi/image/format=auto/images/spiral/5.jpg', alt: 'Spiral Installation - Interior' },
-            { src: '/cdn-cgi/image/format=auto/images/spiral/6.jpg', alt: 'Spiral Installation - Sequence' },
-            { src: '/cdn-cgi/image/format=auto/images/spiral/7.jpg', alt: 'Spiral Installation - Materials' },
-            { src: '/cdn-cgi/image/format=auto/images/spiral/8.jpg', alt: 'Spiral Installation - Documentation' },
-	    { src: '/cdn-cgi/image/format=auto/images/spiral/9.jpg', alt: 'Spiral Installation - Model' }
+            { src: '../images/web/spiral/1-slide.webp', srcset: '../images/web/spiral/1-slide.webp 980w, ../images/web/spiral/1-slide-hd.webp 1700w', width: 5704, height: 5660, full: '../images/web/spiral/1-full.webp', alt: 'Spiral Installation - Overview' },
+            { src: '../images/web/spiral/2-slide.webp', srcset: '../images/web/spiral/2-slide.webp 980w, ../images/web/spiral/2-slide-hd.webp 1700w', width: 5906, height: 5906, full: '../images/web/spiral/2-full.webp', alt: 'Spiral Installation - Detail View' },
+            { src: '../images/web/spiral/3-slide.webp', srcset: '../images/web/spiral/3-slide.webp 980w, ../images/web/spiral/3-slide-hd.webp 1700w', width: 9449, height: 1182, full: '../images/web/spiral/3-full.webp', alt: 'Spiral Installation - Construction' },
+            { src: '../images/web/spiral/4-slide.webp', srcset: '../images/web/spiral/4-slide.webp 980w, ../images/web/spiral/4-slide-hd.webp 1700w', width: 9449, height: 1182, full: '../images/web/spiral/4-full.webp', alt: 'Spiral Installation - Context' },
+            { src: '../images/web/spiral/5-slide.webp', srcset: '../images/web/spiral/5-slide.webp 944w, ../images/web/spiral/5-slide-hd.webp 1440w', width: 1536, height: 1920, full: '../images/web/spiral/5-full.webp', alt: 'Spiral Installation - Interior' },
+            { src: '../images/web/spiral/6-slide.webp', srcset: '../images/web/spiral/6-slide.webp 944w, ../images/web/spiral/6-slide-hd.webp 1440w', width: 1536, height: 1920, full: '../images/web/spiral/6-full.webp', alt: 'Spiral Installation - Sequence' },
+            { src: '../images/web/spiral/7-slide.webp', srcset: '../images/web/spiral/7-slide.webp 944w, ../images/web/spiral/7-slide-hd.webp 1440w', width: 1536, height: 1920, full: '../images/web/spiral/7-full.webp', alt: 'Spiral Installation - Materials' },
+            { src: '../images/web/spiral/8-slide.webp', srcset: '../images/web/spiral/8-slide.webp 980w, ../images/web/spiral/8-slide-hd.webp 1700w', width: 1794, height: 1501, full: '../images/web/spiral/8-full.webp', alt: 'Spiral Installation - Documentation' },
+	    { src: '../images/web/spiral/9-slide.webp', srcset: '../images/web/spiral/9-slide.webp 674w, ../images/web/spiral/9-slide-hd.webp 1029w', width: 1238, height: 2166, full: '../images/web/spiral/9-full.webp', alt: 'Spiral Installation - Model' }
         ];
 
         // DOM elements
@@ -163,12 +158,16 @@
         // Update display
         function updateSlide(index) {
             currentSlideIndex = index;
-            mainImage.src = images[index].src;
-            mainImage.alt = images[index].alt;
+            const image = images[index];
+            mainImage.width = image.width;
+            mainImage.height = image.height;
+            mainImage.srcset = image.srcset;
+            mainImage.src = image.src;
+            mainImage.alt = image.alt;
             
             // Update fullscreen image if it's open
             if (fullscreenOverlay.classList.contains('active')) {
-                fullscreenImage.src = images[index].src;
+                fullscreenImage.src = images[index].full;
                 fullscreenImage.alt = images[index].alt;
             }
             
@@ -191,7 +190,7 @@
 
         // Fullscreen functions
         function openFullscreen() {
-            fullscreenImage.src = images[currentSlideIndex].src;
+            fullscreenImage.src = images[currentSlideIndex].full;
             fullscreenImage.alt = images[currentSlideIndex].alt;
             fullscreenOverlay.classList.add('active');
             document.body.style.overflow = 'hidden';

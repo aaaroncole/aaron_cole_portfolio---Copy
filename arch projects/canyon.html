@@ -5,11 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aaron Cole - Grand Canyon Analysis</title>
     <link rel="stylesheet" href="../style.css">
-<script>
-    // Preload the first image
-    const preloadImage = new Image();
-    preloadImage.src = '/cdn-cgi/image/format=auto/images/canyon/1.jpg';
-</script>
 </head>
 
 <body>
@@ -40,7 +35,7 @@
             <div class="slideshow-container">
                 <!-- Main slide display -->
                 <div class="slide-display">
-                    <img id="mainImage" src="../images/canyon/1.jpg" alt="Grand Canyon Analysis - Overview">
+                    <img id="mainImage" src="../images/web/canyon/1-slide.webp" srcset="../images/web/canyon/1-slide.webp 980w, ../images/web/canyon/1-slide-hd.webp 1700w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 80px), 1040px" width="5000" height="5000" decoding="async" fetchpriority="high" alt="Grand Canyon Analysis - Overview">
                     
                     <!-- Fullscreen button -->
                     <button class="fullscreen-btn" id="fullscreenBtn">
@@ -57,7 +52,7 @@
 
             <!-- Fullscreen overlay -->
             <div class="fullscreen-overlay" id="fullscreenOverlay">
-                <img id="fullscreenImage" src="" alt="" class="fullscreen-image">
+                <img id="fullscreenImage" alt="" class="fullscreen-image">
                 
                 <!-- Fullscreen navigation arrows -->
                 <button class="fullscreen-nav-arrow fullscreen-nav-arrow-left" id="fullscreenPrevArrow"></button>
@@ -67,28 +62,28 @@
             <!-- Thumbnail strip -->
             <div class="thumbnail-strip">
                 <div class="thumbnail active" data-slide="0">
-                    <img src="/cdn-cgi/image/width=150/images/canyon/1.jpg" alt="Overview">
+                    <img src="../images/web/canyon/1-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Overview">
                 </div>
                 <div class="thumbnail" data-slide="1">
-                    <img src="/cdn-cgi/image/width=150/images/canyon/2.jpg" alt="Geological Study">
+                    <img src="../images/web/canyon/2-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Geological Study">
                 </div>
                 <div class="thumbnail" data-slide="2">
-                    <img src="/cdn-cgi/image/width=150/images/canyon/3.jpg" alt="Erosion Patterns">
+                    <img src="../images/web/canyon/3-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Erosion Patterns">
                 </div>
                 <div class="thumbnail" data-slide="3">
-                    <img src="/cdn-cgi/image/width=150/images/canyon/4.jpg" alt="Stratification">
+                    <img src="../images/web/canyon/4-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Stratification">
                 </div>
                 <div class="thumbnail" data-slide="4">
-                    <img src="/cdn-cgi/image/width=150/images/canyon/5.jpg" alt="Mapping">
+                    <img src="../images/web/canyon/5-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Mapping">
                 </div>
                 <div class="thumbnail" data-slide="5">
-                    <img src="/cdn-cgi/image/width=150/images/canyon/6.jpg" alt="Visitor Impact">
+                    <img src="../images/web/canyon/6-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Visitor Impact">
                 </div>
                 <div class="thumbnail" data-slide="6">
-                    <img src="/cdn-cgi/image/width=150/images/canyon/7.jpg" alt="Conservation">
+                    <img src="../images/web/canyon/7-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Conservation">
                 </div>
                 <div class="thumbnail" data-slide="7">
-                    <img src="/cdn-cgi/image/width=150/images/canyon/8.jpg" alt="Final Documentation">
+                    <img src="../images/web/canyon/8-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Final Documentation">
                 </div>
             </div>
 
@@ -133,14 +128,14 @@
         let currentSlideIndex = 0;
         const totalSlides = 8;
         const images = [
-            { src: '/cdn-cgi/image/format=auto/images/canyon/1.jpg', alt: 'Grand Canyon Analysis - Overview' },
-            { src: '/cdn-cgi/image/format=auto/images/canyon/2.jpg', alt: 'Grand Canyon Analysis - Geological Study' },
-            { src: '/cdn-cgi/image/format=auto/images/canyon/3.jpg', alt: 'Grand Canyon Analysis - Erosion Patterns' },
-            { src: '/cdn-cgi/image/format=auto/images/canyon/4.jpg', alt: 'Grand Canyon Analysis - Stratification' },
-            { src: '/cdn-cgi/image/format=auto/images/canyon/5.jpg', alt: 'Grand Canyon Analysis - Mapping' },
-            { src: '/cdn-cgi/image/format=auto/images/canyon/6.jpg', alt: 'Grand Canyon Analysis - Visitor Impact' },
-            { src: '/cdn-cgi/image/format=auto/images/canyon/7.jpg', alt: 'Grand Canyon Analysis - Conservation' },
-            { src: '/cdn-cgi/image/format=auto/images/canyon/8.jpg', alt: 'Grand Canyon Analysis - Final Documentation' }
+            { src: '../images/web/canyon/1-slide.webp', srcset: '../images/web/canyon/1-slide.webp 980w, ../images/web/canyon/1-slide-hd.webp 1700w', width: 5000, height: 5000, full: '../images/web/canyon/1-full.webp', alt: 'Grand Canyon Analysis - Overview' },
+            { src: '../images/web/canyon/2-slide.webp', srcset: '../images/web/canyon/2-slide.webp 980w, ../images/web/canyon/2-slide-hd.webp 1700w', width: 2400, height: 2400, full: '../images/web/canyon/2-full.webp', alt: 'Grand Canyon Analysis - Geological Study' },
+            { src: '../images/web/canyon/3-slide.webp', srcset: '../images/web/canyon/3-slide.webp 980w, ../images/web/canyon/3-slide-hd.webp 1700w', width: 2400, height: 2400, full: '../images/web/canyon/3-full.webp', alt: 'Grand Canyon Analysis - Erosion Patterns' },
+            { src: '../images/web/canyon/4-slide.webp', srcset: '../images/web/canyon/4-slide.webp 980w, ../images/web/canyon/4-slide-hd.webp 1700w', width: 4800, height: 4800, full: '../images/web/canyon/4-full.webp', alt: 'Grand Canyon Analysis - Stratification' },
+            { src: '../images/web/canyon/5-slide.webp', srcset: '../images/web/canyon/5-slide.webp 980w, ../images/web/canyon/5-slide-hd.webp 1700w', width: 4800, height: 4800, full: '../images/web/canyon/5-full.webp', alt: 'Grand Canyon Analysis - Mapping' },
+            { src: '../images/web/canyon/6-slide.webp', srcset: '../images/web/canyon/6-slide.webp 885w, ../images/web/canyon/6-slide-hd.webp 1349w', width: 1548, height: 2065, full: '../images/web/canyon/6-full.webp', alt: 'Grand Canyon Analysis - Visitor Impact' },
+            { src: '../images/web/canyon/7-slide.webp', srcset: '../images/web/canyon/7-slide.webp 885w, ../images/web/canyon/7-slide-hd.webp 1350w', width: 3024, height: 4032, full: '../images/web/canyon/7-full.webp', alt: 'Grand Canyon Analysis - Conservation' },
+            { src: '../images/web/canyon/8-slide.webp', srcset: '../images/web/canyon/8-slide.webp 885w, ../images/web/canyon/8-slide-hd.webp 1350w', width: 3024, height: 4032, full: '../images/web/canyon/8-full.webp', alt: 'Grand Canyon Analysis - Final Documentation' }
         ];
 
         // DOM elements
@@ -157,12 +152,16 @@
         // Update display
         function updateSlide(index) {
             currentSlideIndex = index;
-            mainImage.src = images[index].src;
-            mainImage.alt = images[index].alt;
+            const image = images[index];
+            mainImage.width = image.width;
+            mainImage.height = image.height;
+            mainImage.srcset = image.srcset;
+            mainImage.src = image.src;
+            mainImage.alt = image.alt;
             
             // Update fullscreen image if it's open
             if (fullscreenOverlay.classList.contains('active')) {
-                fullscreenImage.src = images[index].src;
+                fullscreenImage.src = images[index].full;
                 fullscreenImage.alt = images[index].alt;
             }
             
@@ -185,7 +184,7 @@
 
         // Fullscreen functions
         function openFullscreen() {
-            fullscreenImage.src = images[currentSlideIndex].src;
+            fullscreenImage.src = images[currentSlideIndex].full;
             fullscreenImage.alt = images[currentSlideIndex].alt;
             fullscreenOverlay.classList.add('active');
             document.body.style.overflow = 'hidden';

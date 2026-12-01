@@ -5,11 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aaron Cole - Villa Vino</title>
     <link rel="stylesheet" href="../style.css">
-<script>
-    // Preload the first image
-    const preloadImage = new Image();
-    preloadImage.src = '/cdn-cgi/image/format=auto/images/villavino/1.jpg';
-</script>
 </head>
 
 <body>
@@ -40,7 +35,7 @@
             <div class="slideshow-container">
                 <!-- Main slide display -->
                 <div class="slide-display">
-                    <img id="mainImage" src="../images/villavino/1.jpg" alt="Villa Vino - Exterior View">
+                    <img id="mainImage" src="../images/web/villavino/1-slide.webp" srcset="../images/web/villavino/1-slide.webp 980w, ../images/web/villavino/1-slide-hd.webp 1700w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 80px), 1040px" width="9922" height="6615" decoding="async" fetchpriority="high" alt="Villa Vino - Exterior View">
                     
                     <!-- Fullscreen button -->
                     <button class="fullscreen-btn" id="fullscreenBtn">
@@ -57,7 +52,7 @@
 
             <!-- Fullscreen overlay -->
             <div class="fullscreen-overlay" id="fullscreenOverlay">
-                <img id="fullscreenImage" src="" alt="" class="fullscreen-image">
+                <img id="fullscreenImage" alt="" class="fullscreen-image">
                 
                 <!-- Fullscreen navigation arrows -->
                 <button class="fullscreen-nav-arrow fullscreen-nav-arrow-left" id="fullscreenPrevArrow"></button>
@@ -67,31 +62,31 @@
             <!-- Thumbnail strip -->
             <div class="thumbnail-strip">
                 <div class="thumbnail active" data-slide="0">
-                    <img src="/cdn-cgi/image/format=auto/images/villavino/1.jpg" alt="Exterior View">
+                    <img src="../images/web/villavino/1-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Exterior View">
                 </div>
                 <div class="thumbnail" data-slide="1">
-                    <img src="/cdn-cgi/image/format=auto/images/villavino/2.jpg" alt="Courtyard">
+                    <img src="../images/web/villavino/2-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Courtyard">
                 </div>
                 <div class="thumbnail" data-slide="2">
-                    <img src="/cdn-cgi/image/format=auto/images/villavino/3.jpg" alt="Interior">
+                    <img src="../images/web/villavino/3-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Interior">
                 </div>
                 <div class="thumbnail" data-slide="3">
-                    <img src="/cdn-cgi/image/format=auto/images/villavino/4.jpg" alt="Terrace">
+                    <img src="../images/web/villavino/4-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Terrace">
                 </div>
                 <div class="thumbnail" data-slide="4">
-                    <img src="/cdn-cgi/image/format=auto/images/villavino/5.jpg" alt="Kitchen">
+                    <img src="../images/web/villavino/5-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Kitchen">
                 </div>
                 <div class="thumbnail" data-slide="5">
-                    <img src="/cdn-cgi/image/format=auto/images/villavino/6.jpg" alt="Vineyard View">
+                    <img src="../images/web/villavino/6-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Vineyard View">
                 </div>
                 <div class="thumbnail" data-slide="6">
-                    <img src="/cdn-cgi/image/format=auto/images/villavino/7.jpg" alt="Pool Area">
+                    <img src="../images/web/villavino/7-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Pool Area">
                 </div>
                 <div class="thumbnail" data-slide="7">
-                    <img src="/cdn-cgi/image/format=auto/images/villavino/8.jpg" alt="Night View">
+                    <img src="../images/web/villavino/8-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Night View">
                 </div>
                 <div class="thumbnail" data-slide="8">
-                    <img src="/cdn-cgi/image/format=auto/images/villavino/9.jpg" alt="Final Documentation">
+                    <img src="../images/web/villavino/9-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Final Documentation">
                 </div>
             </div>
 
@@ -141,15 +136,15 @@
         let currentSlideIndex = 0;
         const totalSlides = 9;
         const images = [
-            { src: '/cdn-cgi/image/format=auto/images/villavino/1.jpg', alt: 'Villa Vino - Exterior View' },
-            { src: '/cdn-cgi/image/format=auto/images/villavino/2.jpg', alt: 'Villa Vino - Courtyard' },
-            { src: '/cdn-cgi/image/format=auto/images/villavino/3.jpg', alt: 'Villa Vino - Interior' },
-            { src: '/cdn-cgi/image/format=auto/images/villavino/4.jpg', alt: 'Villa Vino - Terrace' },
-            { src: '/cdn-cgi/image/format=auto/images/villavino/5.jpg', alt: 'Villa Vino - Kitchen' },
-            { src: '/cdn-cgi/image/format=auto/images/villavino/6.jpg', alt: 'Villa Vino - Vineyard View' },
-            { src: '/cdn-cgi/image/format=auto/images/villavino/7.jpg', alt: 'Villa Vino - Pool Area' },
-            { src: '/cdn-cgi/image/format=auto/images/villavino/8.jpg', alt: 'Villa Vino - Night View' },
-            { src: '/cdn-cgi/image/format=auto/images/villavino/9.jpg', alt: 'Villa Vino - Final Documentation' }
+            { src: '../images/web/villavino/1-slide.webp', srcset: '../images/web/villavino/1-slide.webp 980w, ../images/web/villavino/1-slide-hd.webp 1700w', width: 9922, height: 6615, full: '../images/web/villavino/1-full.webp', alt: 'Villa Vino - Exterior View' },
+            { src: '../images/web/villavino/2-slide.webp', srcset: '../images/web/villavino/2-slide.webp 843w, ../images/web/villavino/2-slide-hd.webp 1286w', width: 4796, height: 6714, full: '../images/web/villavino/2-full.webp', alt: 'Villa Vino - Courtyard' },
+            { src: '../images/web/villavino/3-slide.webp', srcset: '../images/web/villavino/3-slide.webp 980w, ../images/web/villavino/3-slide-hd.webp 1700w', width: 8092, height: 5797, full: '../images/web/villavino/3-full.webp', alt: 'Villa Vino - Interior' },
+            { src: '../images/web/villavino/4-slide.webp', srcset: '../images/web/villavino/4-slide.webp 980w, ../images/web/villavino/4-slide-hd.webp 1700w', width: 7087, height: 7052, full: '../images/web/villavino/4-full.webp', alt: 'Villa Vino - Terrace' },
+            { src: '../images/web/villavino/5-slide.webp', srcset: '../images/web/villavino/5-slide.webp 980w, ../images/web/villavino/5-slide-hd.webp 1700w', width: 7087, height: 4724, full: '../images/web/villavino/5-full.webp', alt: 'Villa Vino - Kitchen' },
+            { src: '../images/web/villavino/6-slide.webp', srcset: '../images/web/villavino/6-slide.webp 980w, ../images/web/villavino/6-slide-hd.webp 1700w', width: 11221, height: 4724, full: '../images/web/villavino/6-full.webp', alt: 'Villa Vino - Vineyard View' },
+            { src: '../images/web/villavino/7-slide.webp', srcset: '../images/web/villavino/7-slide.webp 980w, ../images/web/villavino/7-slide-hd.webp 1700w', width: 1754, height: 879, full: '../images/web/villavino/7-full.webp', alt: 'Villa Vino - Pool Area' },
+            { src: '../images/web/villavino/8-slide.webp', srcset: '../images/web/villavino/8-slide.webp 980w, ../images/web/villavino/8-slide-hd.webp 1700w', width: 1851, height: 1082, full: '../images/web/villavino/8-full.webp', alt: 'Villa Vino - Night View' },
+            { src: '../images/web/villavino/9-slide.webp', srcset: '../images/web/villavino/9-slide.webp 980w, ../images/web/villavino/9-slide-hd.webp 1700w', width: 5886, height: 3436, full: '../images/web/villavino/9-full.webp', alt: 'Villa Vino - Final Documentation' }
         ];
 
         // DOM elements
@@ -166,12 +161,16 @@
         // Update display
         function updateSlide(index) {
             currentSlideIndex = index;
-            mainImage.src = images[index].src;
-            mainImage.alt = images[index].alt;
+            const image = images[index];
+            mainImage.width = image.width;
+            mainImage.height = image.height;
+            mainImage.srcset = image.srcset;
+            mainImage.src = image.src;
+            mainImage.alt = image.alt;
             
             // Update fullscreen image if it's open
             if (fullscreenOverlay.classList.contains('active')) {
-                fullscreenImage.src = images[index].src;
+                fullscreenImage.src = images[index].full;
                 fullscreenImage.alt = images[index].alt;
             }
             
@@ -194,7 +193,7 @@
 
         // Fullscreen functions
         function openFullscreen() {
-            fullscreenImage.src = images[currentSlideIndex].src;
+            fullscreenImage.src = images[currentSlideIndex].full;
             fullscreenImage.alt = images[currentSlideIndex].alt;
             fullscreenOverlay.classList.add('active');
             document.body.style.overflow = 'hidden';

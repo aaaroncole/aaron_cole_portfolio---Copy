@@ -5,11 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aaron Cole - 4 Minute Warning</title>
     <link rel="stylesheet" href="../style.css">
-<script>
-    // Preload the first image
-    const preloadImage = new Image();
-    preloadImage.src = '/cdn-cgi/image/format=auto/images/nuclear/1.jpg';
-</script>
 </head>
 
 <body>
@@ -37,7 +32,7 @@
             <p class="project-subtitle">memorial · 2024</p>
 
             <div class="slide-display">
-                <img src="../images/nuclear/1.jpg" alt="4 Minute Warning - Site Overview">
+                <img id="mainImage" src="../images/web/nuclear/1-slide.webp" srcset="../images/web/nuclear/1-slide.webp 980w, ../images/web/nuclear/1-slide-hd.webp 1700w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 80px), 1040px" width="5379" height="3804" decoding="async" fetchpriority="high" alt="4 Minute Warning - Site Overview">
 		<button class="fullscreen-btn" id="fullscreenBtn">
                         <svg viewBox="0 0 24 24">
                             <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
@@ -48,7 +43,7 @@
             </div>
 
 	    <div class="fullscreen-overlay" id="fullscreenOverlay">
-                <img id="fullscreenImage" src="" alt="" class="fullscreen-image">
+                <img id="fullscreenImage" alt="" class="fullscreen-image">
                 
                 <!-- Fullscreen navigation arrows -->
                 <button class="fullscreen-nav-arrow fullscreen-nav-arrow-left" id="fullscreenPrevArrow"></button>
@@ -94,7 +89,7 @@ Memorial Competition #4.</p>
 // single image setup
  let currentSlideIndex = 0;
         const images = [
-            { src: '../images/nuclear/1.jpg', alt: '4 Minute Warning - Site Overview' }
+            { src: '../images/web/nuclear/1-slide.webp', srcset: '../images/web/nuclear/1-slide.webp 980w, ../images/web/nuclear/1-slide-hd.webp 1700w', width: 5379, height: 3804, full: '../images/web/nuclear/1-full.webp', alt: '4 Minute Warning - Site Overview' }
         ];
 
 // DOM elements
@@ -111,12 +106,16 @@ Memorial Competition #4.</p>
 // Update display
         function updateSlide(index) {
             currentSlideIndex = index;
-            mainImage.src = images[index].src;
-            mainImage.alt = images[index].alt;
+            const image = images[index];
+            mainImage.width = image.width;
+            mainImage.height = image.height;
+            mainImage.srcset = image.srcset;
+            mainImage.src = image.src;
+            mainImage.alt = image.alt;
             
             // Update fullscreen image if it's open
             if (fullscreenOverlay.classList.contains('active')) {
-                fullscreenImage.src = images[index].src;
+                fullscreenImage.src = images[index].full;
                 fullscreenImage.alt = images[index].alt;
             }
             
@@ -129,7 +128,7 @@ Memorial Competition #4.</p>
 
 	// Fullscreen functions
         function openFullscreen() {
-            fullscreenImage.src = images[currentSlideIndex].src;
+            fullscreenImage.src = images[currentSlideIndex].full;
             fullscreenImage.alt = images[currentSlideIndex].alt;
             fullscreenOverlay.classList.add('active');
             document.body.style.overflow = 'hidden';

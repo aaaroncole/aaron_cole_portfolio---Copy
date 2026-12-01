@@ -42,37 +42,37 @@
             <!-- Photo Grid -->
             <div class="photo-grid">
                 <div class="photo-item">
-                    <img src="/cdn-cgi/image/format=auto/images/p-arches/1.jpg" alt="Morning commute on Atlantic Avenue">
+                    <img src="../images/web/p-arches/1-gallery.webp" srcset="../images/web/p-arches/1-gallery.webp 680w, ../images/web/p-arches/1-gallery-hd.webp 1147w" sizes="(max-width: 768px) calc(100vw - 30px), (max-width: 1200px) calc(50vw - 55px), 505px" width="3836" height="5754" decoding="async" fetchpriority="high" data-full="../images/web/p-arches/1-full.webp" alt="Morning commute on Atlantic Avenue">
                     <div class="photo-caption">the drive out of the park</div>
                 </div>
 
                 <div class="photo-item">
-                    <img src="/cdn-cgi/image/format=auto/images/p-arches/2.jpg" alt="Corner bodega reflections">
+                    <img src="../images/web/p-arches/2-gallery.webp" srcset="../images/web/p-arches/2-gallery.webp 680w, ../images/web/p-arches/2-gallery-hd.webp 1147w" sizes="(max-width: 768px) calc(100vw - 30px), (max-width: 1200px) calc(50vw - 55px), 505px" width="3401" height="5102" decoding="async" loading="lazy" data-full="../images/web/p-arches/2-full.webp" alt="Corner bodega reflections">
                     <div class="photo-caption">Delicate Arch</div>
                 </div>
 
                 <div class="photo-item">
-                    <img src="/cdn-cgi/image/format=auto/images/p-arches/3.jpg" alt="Afternoon shadows in Prospect Park">
+                    <img src="../images/web/p-arches/3-gallery.webp" srcset="../images/web/p-arches/3-gallery.webp 680w, ../images/web/p-arches/3-gallery-hd.webp 1147w" sizes="(max-width: 768px) calc(100vw - 30px), (max-width: 1200px) calc(50vw - 55px), 505px" width="4000" height="6000" decoding="async" loading="lazy" data-full="../images/web/p-arches/3-full.webp" alt="Afternoon shadows in Prospect Park">
                     <div class="photo-caption">Pantheon Arch - unofficial name</div>
                 </div>
 
                 <div class="photo-item">
-                    <img src="/cdn-cgi/image/format=auto/images/p-arches/4.jpg" alt="Subway platform waiting">
+                    <img src="../images/web/p-arches/4-gallery.webp" srcset="../images/web/p-arches/4-gallery.webp 680w, ../images/web/p-arches/4-gallery-hd.webp 1147w" sizes="(max-width: 768px) calc(100vw - 30px), (max-width: 1200px) calc(50vw - 55px), 505px" width="4000" height="6000" decoding="async" loading="lazy" data-full="../images/web/p-arches/4-full.webp" alt="Subway platform waiting">
                     <div class="photo-caption">divinely sculpted for bonfires and chants</div>
                 </div>
 
                 <div class="photo-item">
-                    <img src="/cdn-cgi/image/format=auto/images/p-arches/5.jpg" alt="Evening light through fire escape">
+                    <img src="../images/web/p-arches/5-gallery.webp" srcset="../images/web/p-arches/5-gallery.webp 680w, ../images/web/p-arches/5-gallery-hd.webp 1147w" sizes="(max-width: 768px) calc(100vw - 30px), (max-width: 1200px) calc(50vw - 55px), 505px" width="3954" height="5931" decoding="async" loading="lazy" data-full="../images/web/p-arches/5-full.webp" alt="Evening light through fire escape">
                     <div class="photo-caption">perhaps the most obvious of the altars</div>
                 </div>
 
                 <div class="photo-item">
-                    <img src="/cdn-cgi/image/format=auto/images/p-arches/6.jpg" alt="Weekend market bustle">
+                    <img src="../images/web/p-arches/6-gallery.webp" srcset="../images/web/p-arches/6-gallery.webp 680w, ../images/web/p-arches/6-gallery-hd.webp 1147w" sizes="(max-width: 768px) calc(100vw - 30px), (max-width: 1200px) calc(50vw - 55px), 505px" width="3877" height="5816" decoding="async" loading="lazy" data-full="../images/web/p-arches/6-full.webp" alt="Weekend market bustle">
                     <div class="photo-caption">shrubs</div>
                 </div>
 
                 <div class="photo-item">
-                    <img src="/cdn-cgi/image/format=auto/images/p-arches/7.jpg" alt="Weekend market bustle">
+                    <img src="../images/web/p-arches/7-gallery.webp" srcset="../images/web/p-arches/7-gallery.webp 680w, ../images/web/p-arches/7-gallery-hd.webp 1147w" sizes="(max-width: 768px) calc(100vw - 30px), (max-width: 1200px) calc(50vw - 55px), 505px" width="4000" height="6000" decoding="async" loading="lazy" data-full="../images/web/p-arches/7-full.webp" alt="Weekend market bustle">
                     <div class="photo-caption">details</div>
                 </div>
          
@@ -86,7 +86,7 @@
 
     <!-- Fullscreen overlay -->
     <div class="fullscreen-overlay" id="fullscreenOverlay">
-        <img id="fullscreenImage" src="" alt="" class="fullscreen-image">
+        <img id="fullscreenImage" alt="" class="fullscreen-image">
     </div>
 
     <script>
@@ -99,7 +99,7 @@
         // Add click listeners to all photos
         photoImages.forEach(img => {
             img.addEventListener('click', () => {
-                openFullscreen(img.src, img.alt);
+                openFullscreen(img.dataset.full, img.alt);
             });
         });
 
