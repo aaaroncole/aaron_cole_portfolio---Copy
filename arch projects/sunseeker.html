@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aaron Cole - Home for a Sunseeker</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../portfolio.css">
+    <script src="new-project-gallery.js" defer></script>
+</head>
+<body class="project-page">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div class="portfolio-layout">
+        <header class="site-index">
+            <a class="site-name" href="../index.html">Aaron Cole</a>
+            <nav class="site-nav" aria-label="Portfolio">
+                <a href="../architecture.html" aria-current="true">Architecture</a>
+                <a href="../photography.html">Photo</a>
+                <a href="../journal.html">Journal</a>
+                <a href="../info.html">Info</a>
+            </nav>
+        </header>
+
+        <main class="content-container site-content" id="content" tabindex="-1">
+            <a href="../architecture.html" class="back-button" aria-label="Back to Architecture">←</a>
+
+            <h1 class="project-title">Home for a Sunseeker</h1>
+            <p class="project-subtitle">Single Family Home · 2023</p>
+
+            <div class="slideshow-container">
+                <div class="slide-display">
+                    <img id="mainImage" src="../images/web/sunseeker/1-slide.webp" srcset="../images/web/sunseeker/1-slide.webp 980w, ../images/web/sunseeker/1-slide-hd.webp 1700w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 80px), 1040px" width="3508" height="2480" decoding="async" fetchpriority="high" data-full="../images/web/sunseeker/1-full.webp" alt="Home for a Sunseeker — project board">
+                    <button type="button" class="fullscreen-btn" id="fullscreenBtn" aria-label="View slide fullscreen">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="project-description">
+                <h3>Project Overview</h3>
+                <p>This panel was submitted for Buildner’s Home of Shadows Competition #2</p>
+
+                <div class="project-details">
+                    <div class="detail-item">
+                        <div class="detail-label">Location</div>
+                        <div class="detail-value">Northland, New Zealand</div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Year</div>
+                        <div class="detail-value">2023</div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Type</div>
+                        <div class="detail-value">Single Family Home</div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Studio</div>
+                        <div class="detail-value">BUILDNER Competitions</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="fullscreen-overlay" id="fullscreenOverlay" role="dialog" aria-modal="true" aria-label="Fullscreen slide" tabindex="-1">
+        <img id="fullscreenImage" alt="" class="fullscreen-image">
+    </div>
+</body>
+</html>

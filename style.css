@@ -491,3 +491,9 @@
                 font-size: 14px;
             }
         }
+
+/* Thumbnail buttons for architecture project slideshows. */
+.thumbnail-strip button.thumbnail {
+    background: white;
+    padding: 0;
+}

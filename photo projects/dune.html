@@ -5,38 +5,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aaron Cole - DUNE</title>
     <link rel="stylesheet" href="../photostyle.css">
+    <link rel="stylesheet" href="../portfolio.css">
+    <script src="project-soundtrack.js" defer></script>
 </head>
-<body>
-    <div class="page-container">
-        <header class="header">
-            <a href="../index.html" class="logo">aaron cole</a>
-            <nav class="nav">
-                <div class="dropdown">
-                    <span class="work-label">work</span> 
-                    <div class="dropdown-content">
-                        <a href="../architecture.html">architecture</a>
-                        <a href="../photography.html" class="active">photography</a>
-                    </div>
-                </div>
-                <a href="../journal.html">journal</a>
-                <a href="../info.html">info</a>
+<body class="project-page">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div class="portfolio-layout">
+        <header class="site-index">
+            <a class="site-name" href="../index.html">Aaron Cole</a>
+            <nav class="site-nav" aria-label="Portfolio">
+                <a href="../architecture.html">Architecture</a>
+                <a href="../photography.html" aria-current="true">Photo</a>
+                <a href="../journal.html">Journal</a>
+                <a href="../info.html">Info</a>
             </nav>
         </header>
 
-        <div class="content-container">
-            <a href="../photography.html" class="back-button">← photography</a>
+        <div class="content-container site-content" id="content" role="main" tabindex="-1">
+            <a href="../photography.html" class="back-button" aria-label="Back to Photo">←</a>
             
             <div class="project-header">
                 <h1 class="project-title">DUNE</h1>
                 <div class="project-meta">
-                    <span>great sand dunes national park</span>
+                    <span>Great Sand Dunes National Park</span>
                     <span>•</span>
-                    <span>2022-present</span>
+                    <span>2022–present</span>
                 </div>
                 <div class="project-description">
                     <p>An ongoing study of the dunes in this park and their everchanging forms. I've captured these photos over the course of multiple trips I've taken over the past few years.</p>
                     <p>Most of these were taken during a camping trip I took with a friend in the summer of 2024. During our hike the weather was chaotic - rain, wind, sand pelting our legs, lightning accompanied by static noise and our hair standing up. By morning, the most beautifully still sunrise I've ever seen.</p>
                 </div>
+                <details class="project-soundtrack">
+                    <summary><cite>Lifelike</cite> by Porter Robinson</summary>
+                    <div class="project-soundtrack-player"></div>
+                    <template>
+                        <iframe title="Spotify player for Lifelike" src="https://open.spotify.com/embed/track/70gDh9HAjzlRjEyrlR3y9d" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                    </template>
+                    <a href="https://open.spotify.com/track/70gDh9HAjzlRjEyrlR3y9d" target="_blank" rel="noopener">Open in Spotify</a>
+                </details>
             </div>
 
             <!-- Photo Grid -->

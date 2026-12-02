@@ -5,31 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aaron Cole - Noguchi Extension</title>
        <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../portfolio.css">
 </head>
 
-<body>
-    <div class="page-container">
-         <header class="header">
-    		<a href="../index.html" class="logo">aaron cole</a>
-    		<nav class="nav">
-       		 <div class="dropdown">
-          		 <span class="work-label">work</span> 
-           		 <div class="dropdown-content">
-               		 <a href="../architecture.html" class="active">architecture</a>
-               		 <a href="../photography.html">photography</a>
-           		 </div>
-       		 </div>
-       		 <a href="../journal.html">journal</a>
-        		<a href="../info.html">info</a>
-   		 </nav>
-	</header>
+<body class="project-page">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <div class="portfolio-layout">
+        <header class="site-index">
+            <a class="site-name" href="../index.html">Aaron Cole</a>
+            <nav class="site-nav" aria-label="Portfolio">
+                <a href="../architecture.html" aria-current="true">Architecture</a>
+                <a href="../photography.html">Photo</a>
+                <a href="../journal.html">Journal</a>
+                <a href="../info.html">Info</a>
+            </nav>
+        </header>
 
 
-        <div class="content-container">
-            <a href="../architecture.html" class="back-button">← architecture</a>
+        <div class="content-container site-content" id="content" role="main" tabindex="-1">
+            <a href="../architecture.html" class="back-button" aria-label="Back to Architecture">←</a>
             
             <h1 class="project-title">Noguchi Extension</h1>
-            <p class="project-subtitle">museum · 2025</p>
+            <p class="project-subtitle">Museum · 2025</p>
 
             <!-- Slideshow -->
             <div class="slideshow-container">
@@ -136,7 +133,7 @@
 
             <!-- Project description -->
             <div class="project-description">
-                <h3>project overview</h3>
+                <h3>Project Overview</h3>
                 <p>This project is an extension of the existing Noguchi Museum in Astoria, Queens. Sitting on the site directly next to it, the extension is a series of four volumes that "clip" onto the other site: the circle, the box, and the atrium, all joined together by the spine. These playful volumes take inspiration from much of Noguchi's work; the way he seamlessly fused volumes together inspired our massing exercises.</p>
                 
                 <p>The spine contains the museum's heart: a classroom, ceramics studio, and a kiln room. These spaces combined with the museum prep and studio exhibition make it the "functional" volume, while the structural brick walls also make it the "hard" volume and facade.</p>

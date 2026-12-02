@@ -1,0 +1,466 @@
+@font-face {
+    font-family: Geist;
+    src: url('fonts/geist-variable.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+:root {
+    color-scheme: light;
+    --ink: #191919;
+    --muted: #595959;
+    --line: #deded9;
+    --canvas: #fff;
+    --gutter: clamp(1.25rem, 3.4vw, 3.5rem);
+    --image-gap: clamp(0.875rem, 2vw, 1.625rem);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: Geist, 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: fixed;
+    inset: 0.75rem auto auto 0.75rem;
+    z-index: 1;
+    padding: 0.5rem 0.75rem;
+    background: var(--canvas);
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: none;
+}
+
+.portfolio-layout {
+    display: grid;
+    grid-template-columns: 10rem minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(2rem, 5vw, 5.5rem);
+    max-width: 100rem;
+    margin-inline: auto;
+    padding: clamp(1.75rem, 3.5vw, 3.25rem) var(--gutter) 5rem;
+}
+
+.site-index {
+    position: sticky;
+    top: 2rem;
+    align-self: start;
+}
+
+.site-name {
+    display: inline-block;
+    font-size: clamp(1.125rem, 1.75vw, 1.625rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.045em;
+    text-decoration: none;
+}
+
+.site-nav {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+}
+
+.site-nav a {
+    justify-self: start;
+    font-size: 0.9375rem;
+    font-weight: 570;
+    text-decoration: none;
+}
+
+.site-nav a:is(:hover, [aria-current='page']) {
+    text-decoration: underline;
+}
+
+.site-content {
+    min-width: 0;
+}
+
+.selected-work,
+.project-grid,
+.photo-gallery {
+    display: grid;
+    gap: var(--image-gap);
+}
+
+.selected-work {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(0.75rem, 1.5vw, 1.5rem);
+}
+
+.selected-card,
+.project-item,
+.photo-project,
+.journal-entry {
+    min-width: 0;
+    color: inherit;
+    text-decoration: none;
+}
+
+.selected-card img,
+.project-image,
+.photo-image,
+.entry-thumbnail,
+.info-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.selected-card img {
+    max-height: 33rem;
+    object-fit: contain;
+    object-position: top left;
+}
+
+.selected-card--feature img {
+    max-height: none;
+}
+
+.project-info {
+    display: grid;
+    gap: 0.125rem;
+    margin-top: 0.55rem;
+    font-size: 0.9375rem;
+    line-height: 1.35;
+}
+
+.project-name,
+.photo-name,
+.entry-title {
+    font-weight: 610;
+}
+
+.project-type,
+.entry-meta,
+.contact-label {
+    color: var(--muted);
+}
+
+.project-item:hover .project-name,
+.journal-entry:hover .entry-title {
+    text-decoration: underline;
+}
+
+.project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: clamp(1.75rem, 3.5vw, 3rem);
+}
+
+.project-image {
+    aspect-ratio: 1;
+    object-fit: cover;
+    background: #f5f5f3;
+}
+
+.project-cover {
+    position: relative;
+}
+
+.project-cover-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.photo-gallery {
+    grid-template-columns: minmax(0, 1fr);
+    width: min(100%, 40rem);
+    gap: clamp(1rem, 2vw, 1.6rem);
+    margin-inline: auto;
+}
+
+.photo-project {
+    position: relative;
+    display: block;
+}
+
+.photo-image {
+    background: #f5f5f3;
+}
+
+.photo-info {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 2rem 1rem 0.8rem;
+    color: white;
+    background: linear-gradient(transparent, rgb(0 0 0 / 78%));
+    font-size: 0.9375rem;
+    line-height: 1.35;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 160ms ease;
+}
+
+.photo-project:focus-visible .photo-info {
+    opacity: 1;
+}
+
+@media (hover: hover) {
+    .photo-project:hover .photo-info {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .photo-info {
+        transition: none;
+    }
+}
+
+.journal-entry {
+    display: grid;
+    grid-template-columns: minmax(0, 15rem) minmax(0, 29rem);
+    align-items: start;
+    gap: var(--image-gap);
+    padding-block: 0.15rem 1.75rem;
+}
+
+.entry-thumbnail {
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.entry-title {
+    margin: 0 0 0.75rem;
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
+    line-height: 1.2;
+    letter-spacing: -0.026em;
+}
+
+.entry-date {
+    display: block;
+    margin-bottom: 0.375rem;
+    font-weight: 560;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 36rem) minmax(0, 15.5rem);
+    align-items: start;
+    gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+.info-bio {
+    line-height: 1.65;
+}
+
+.info-bio p {
+    margin: 0 0 1.15rem;
+}
+
+.info-bio p:last-child {
+    margin-bottom: 0;
+}
+
+.info-photo img {
+    max-width: 15.5rem;
+}
+
+.info-contact {
+    margin-top: 2.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--line);
+}
+
+.info-contact h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.125rem;
+    font-weight: 610;
+}
+
+.contact-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem 1.5rem;
+    max-width: 40rem;
+}
+
+.contact-label {
+    font-size: 0.9375rem;
+}
+
+.contact-value {
+    overflow-wrap: anywhere;
+}
+
+/* Shared navigation and typography for individual project pages. */
+.project-page {
+    width: 100%;
+}
+
+.project-page .content-container {
+    margin: 0;
+    padding: 0;
+}
+
+.project-page .back-button {
+    margin: 0 0 1rem;
+    color: var(--muted);
+    font-size: 0.9375rem;
+    font-weight: 560;
+}
+
+.project-page .back-button:hover {
+    color: var(--ink);
+    text-decoration: underline;
+}
+
+.project-page .project-title {
+    margin: 0 0 0.45rem;
+    color: var(--ink);
+    font-size: clamp(2rem, 3.3vw, 3rem);
+    font-weight: 640;
+    line-height: 1.08;
+    letter-spacing: -0.052em;
+    text-align: left;
+}
+
+.project-page :is(.project-meta, .project-subtitle) {
+    margin: 0 0 1.3rem;
+    color: var(--muted);
+    font-size: 1rem;
+    font-weight: 450;
+    letter-spacing: 0;
+    text-align: left;
+}
+
+.project-page .project-meta {
+    flex-flow: row wrap;
+    justify-content: flex-start;
+    column-gap: 0.55rem;
+}
+
+.project-page .project-description {
+    max-width: 46rem;
+    margin-inline: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.project-soundtrack {
+    max-width: 25rem;
+    margin-top: 0.9rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.project-soundtrack summary {
+    cursor: pointer;
+    padding-block: 0.35rem;
+}
+
+.project-soundtrack summary:hover,
+.project-soundtrack summary cite {
+    color: var(--ink);
+}
+
+.project-soundtrack iframe {
+    display: block;
+    width: 100%;
+    margin-block: 0.55rem;
+    border: 0;
+    border-radius: 0.75rem;
+}
+
+.project-page .project-description h3 {
+    color: var(--ink);
+    font-size: 1.125rem;
+    font-weight: 610;
+    letter-spacing: 0;
+}
+
+.project-page :is(.project-description p, .detail-value) {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.project-page :is(.detail-label, .photo-caption) {
+    color: var(--muted);
+    font-size: 0.875rem;
+    letter-spacing: 0;
+}
+
+@media (max-width: 58rem) {
+    .portfolio-layout {
+        grid-template-columns: 7.5rem minmax(0, 1fr);
+        gap: 2rem;
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 45rem) {
+    .portfolio-layout {
+        display: block;
+        padding-block: 1.25rem 3rem;
+    }
+
+    .site-index {
+        position: static;
+        margin-bottom: 2rem;
+    }
+
+    .site-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.125rem;
+        margin-top: 0.75rem;
+        padding-top: 0.6rem;
+    }
+
+    .selected-work {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .info-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .journal-entry {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 27rem) {
+    .site-nav {
+        column-gap: 0.85rem;
+    }
+
+    .journal-entry,
+    .contact-details {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .entry-thumbnail {
+        max-width: 15rem;
+    }
+}
