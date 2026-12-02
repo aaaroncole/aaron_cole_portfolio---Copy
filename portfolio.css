@@ -261,7 +261,6 @@ a {
 .bio-groups {
     display: grid;
     gap: 1.75rem;
-    margin-top: 1.5rem;
 }
 
 .bio-details {
@@ -284,6 +283,17 @@ a {
 
 .bio a {
     text-decoration: none;
+}
+
+.bio a::after {
+    content: "";
+    display: inline-block;
+    width: 0.85em;
+    height: 0.85em;
+    margin-inline-start: 0.4em;
+    vertical-align: -0.12em;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23595959' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71'/%3E%3Cpath d='M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/%3E%3C/svg%3E") center / contain no-repeat;
+    opacity: 0.55;
 }
 
 .bio a:hover {
@@ -312,8 +322,7 @@ a {
     text-decoration: underline;
 }
 
-.project-page .project-title,
-.bio h1 {
+.project-page .project-title {
     margin: 0 0 0.45rem;
     color: var(--ink);
     font-size: clamp(2rem, 3.3vw, 3rem);
