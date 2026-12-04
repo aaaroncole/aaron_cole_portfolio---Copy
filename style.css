@@ -497,3 +497,103 @@
     background: white;
     padding: 0;
 }
+
+/* Fullscreen zoom controls for architecture galleries. */
+.fullscreen-overlay.fullscreen-zoom-enabled {
+    height: 100dvh;
+    overflow: hidden;
+}
+
+.fullscreen-zoom-enabled .fullscreen-image {
+    max-height: 95dvh;
+    user-select: none;
+}
+
+.fullscreen-zoom-enabled .fullscreen-image.is-zoomed {
+    cursor: grab;
+}
+
+.fullscreen-zoom-enabled .fullscreen-image.is-zoomed.is-dragging {
+    cursor: grabbing;
+}
+
+.fullscreen-zoom-enabled .fullscreen-nav-arrow {
+    width: min(100px, 16vw);
+}
+
+.fullscreen-zoom-controls,
+.fullscreen-zoom-close {
+    position: absolute;
+    z-index: 20;
+    border: 1px solid rgb(255 255 255 / 24%);
+    border-radius: 8px;
+    background: rgb(14 14 14 / 58%);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 16px rgb(0 0 0 / 16%);
+}
+
+.fullscreen-zoom-controls {
+    bottom: max(22px, calc(var(--image-bottom-gap, 0px) + 4px), calc(env(safe-area-inset-bottom) + 6px));
+    left: 50%;
+    display: flex;
+    overflow: hidden;
+    transform: translateX(-50%);
+}
+
+.fullscreen-zoom-controls[hidden] {
+    display: none;
+}
+
+.fullscreen-zoom-close {
+    top: max(16px, env(safe-area-inset-top));
+    right: max(16px, env(safe-area-inset-right));
+}
+
+.fullscreen-zoom-controls button,
+.fullscreen-zoom-close {
+    min-width: 44px;
+    min-height: 44px;
+    color: #fff;
+    font: 20px/1 system-ui, sans-serif;
+    cursor: pointer;
+}
+
+.fullscreen-zoom-controls button {
+    min-width: 40px;
+    min-height: 40px;
+    border: 0;
+    background: transparent;
+    font-size: 18px;
+}
+
+.fullscreen-zoom-controls button:nth-child(2) {
+    min-width: 58px;
+    border-inline: 1px solid rgb(255 255 255 / 18%);
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+}
+
+.fullscreen-zoom-controls button:hover {
+    background: rgb(0 0 0 / 20%);
+}
+
+.fullscreen-zoom-close:hover {
+    background: rgb(14 14 14 / 72%);
+}
+
+.fullscreen-zoom-controls button:focus-visible,
+.fullscreen-zoom-close:focus-visible,
+.fullscreen-zoom-enabled .fullscreen-nav-arrow:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+.fullscreen-zoom-controls button:focus-visible {
+    outline-offset: -3px;
+}
+
+.fullscreen-zoom-controls button[aria-disabled="true"] {
+    color: #aaa;
+    cursor: default;
+}
