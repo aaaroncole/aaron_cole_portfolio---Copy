@@ -131,6 +131,18 @@
                     <img src="../../images/web/noguchi/22-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Final Documentation">
                 </div>
 
+                <div class="thumbnail" data-slide="22">
+                    <img src="../../images/web/noguchi/23-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Program Diagram">
+                </div>
+
+                <div class="thumbnail" data-slide="23">
+                    <img src="../../images/web/noguchi/24-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Site Axonometric">
+                </div>
+
+                <div class="thumbnail" data-slide="24">
+                    <img src="../../images/web/noguchi/25-thumb.webp" width="240" height="160" decoding="async" loading="lazy" alt="Longitudinal Section">
+                </div>
+
             </div>
 
             <!-- Project description -->
@@ -179,7 +191,6 @@
         // ===== SLIDESHOW SYSTEM =====
 
 let currentSlideIndex = 0;
-const totalSlides = 22;
 const images = [
     { src: '../../images/web/noguchi/1-slide.webp', srcset: '../../images/web/noguchi/1-slide.webp 980w, ../../images/web/noguchi/1-slide-hd.webp 1700w', width: 3000, height: 3000, full: '../../images/web/noguchi/1-full.webp', alt: 'Noguchi Extension - Exterior View' },
     { src: '../../images/web/noguchi/2-slide.webp', srcset: '../../images/web/noguchi/2-slide.webp 980w, ../../images/web/noguchi/2-slide-hd.webp 1700w', width: 2500, height: 2500, full: '../../images/web/noguchi/2-full.webp', alt: 'Noguchi Extension - Interior Gallery' },
@@ -203,7 +214,11 @@ const images = [
     { src: '../../images/web/noguchi/20-slide.webp', srcset: '../../images/web/noguchi/20-slide.webp 980w, ../../images/web/noguchi/20-slide-hd.webp 1700w', width: 6000, height: 4000, full: '../../images/web/noguchi/20-full.webp', alt: 'Noguchi Extension - Final Documentation' },
     { src: '../../images/web/noguchi/21-slide.webp', srcset: '../../images/web/noguchi/21-slide.webp 787w, ../../images/web/noguchi/21-slide-hd.webp 1200w', width: 4000, height: 6000, full: '../../images/web/noguchi/21-full.webp', alt: 'Noguchi Extension - Final Documentation' },
     { src: '../../images/web/noguchi/22-slide.webp', srcset: '../../images/web/noguchi/22-slide.webp 787w, ../../images/web/noguchi/22-slide-hd.webp 1200w', width: 4000, height: 6000, full: '../../images/web/noguchi/22-full.webp', alt: 'Noguchi Extension - Final Documentation' },
+    { src: '../../images/web/noguchi/23-slide.webp', srcset: '../../images/web/noguchi/23-slide.webp 980w, ../../images/web/noguchi/23-slide-hd.webp 1700w', width: 4000, height: 4000, full: '../../images/web/noguchi/23-full.webp', alt: 'Noguchi Extension - Program Diagram' },
+    { src: '../../images/web/noguchi/24-slide.webp', srcset: '../../images/web/noguchi/24-slide.webp 980w, ../../images/web/noguchi/24-slide-hd.webp 1700w', width: 4000, height: 4000, full: '../../images/web/noguchi/24-full.webp', alt: 'Noguchi Extension - Site Axonometric' },
+    { src: '../../images/web/noguchi/25-slide.webp', srcset: '../../images/web/noguchi/25-slide.webp 980w, ../../images/web/noguchi/25-slide-hd.webp 1700w', width: 4000, height: 688, full: '../../images/web/noguchi/25-full.webp', alt: 'Noguchi Extension - Longitudinal Section' },
 ];
+const totalSlides = images.length;
 
 // DOM elements
 const mainImage = document.getElementById('mainImage');
